@@ -4,7 +4,6 @@ An interactive **3-page Power BI dashboard** (Overview, Ratings, and Reviews) bu
 
 ## Dashboard Previews
 
-## Dashboard Previews
 
 ### 1. Overview
 ![Global Airbnb Dashboard - Overview](1_Overview.png)
