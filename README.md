@@ -2,6 +2,17 @@
 
 An interactive **3-page Power BI dashboard** (Overview, Ratings, and Reviews) built to analyze global Airbnb listing performance, host trust signals, and seasonal review trends across major cities.
 
+## Dashboard Previews
+
+### 1. Overview
+![Global Airbnb Dashboard - Overview](overview.png)
+
+### 2. Ratings
+![Global Airbnb Dashboard - Ratings](ratings.png)
+
+### 3. Reviews
+![Global Airbnb Dashboard - Reviews](reviews.png)
+
 ## Key Insights
 * **66.9% of hosts** are fully verified (profile picture + government ID).
 * **98.8% of reviewers** submit 3 or fewer reviews, highlighting the predominance of casual/one-time travelers.
