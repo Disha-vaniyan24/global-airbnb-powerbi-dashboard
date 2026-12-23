@@ -4,14 +4,16 @@ An interactive **3-page Power BI dashboard** (Overview, Ratings, and Reviews) bu
 
 ## Dashboard Previews
 
+## Dashboard Previews
+
 ### 1. Overview
-![Global Airbnb Dashboard - Overview](overview.png)
+![Global Airbnb Dashboard - Overview](1_Overview.png)
 
 ### 2. Ratings
-![Global Airbnb Dashboard - Ratings](ratings.png)
+![Global Airbnb Dashboard - Ratings](2_Ratings.png)
 
 ### 3. Reviews
-![Global Airbnb Dashboard - Reviews](reviews.png)
+![Global Airbnb Dashboard - Reviews](3_Reviews.png)
 
 ## Key Insights
 * **66.9% of hosts** are fully verified (profile picture + government ID).
